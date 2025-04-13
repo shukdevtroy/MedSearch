@@ -1,0 +1,5 @@
+pandas 
+numpy==1.26.3
+sentence-transformers 
+faiss-cpu 
+symspellpy
